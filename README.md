@@ -2,7 +2,7 @@
 <div align="center">
     <h2>🚀 About Me</h2>
 <!--     <p><img src="termina-gh.gif" alt="Terminal GH GIF" /></p> -->
-    <p>I’m a mathematician dedicated to advancing cancer treatment with a focus on radiotherapy. My expertise lies in developing models that seamlessly blend mathematical mechanistic approaches with Artificial Intelligence.</p>
+    <p>I am a mathematician working on computational modeling, specializing in stochastic models, biological systems, computational oncology, radiotherapy, and scientific machine learning at the interface of AI and mathematical modeling.</p>
 </div>
 
 <div align="center">
