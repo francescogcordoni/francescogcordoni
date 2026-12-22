@@ -82,7 +82,7 @@ single- and multi-event distributions across micrometer scales.
 
 ## 💻 Languages
 
-I primarily code in **Julia** and **R**, with performance-critical components in **C++**.
+I primarily code in **Julia** and **R**, and also work in **C++**.
 
 <div align="center">
   <img src="https://img.shields.io/badge/Julia-9558B2?style=flat-square&logo=julia&logoColor=white" alt="Julia"/>
@@ -112,12 +112,5 @@ I primarily code in **Julia** and **R**, with performance-critical components in
 <br><br>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=francescogcordoni&theme=github-compact&hide_border=true&area=true" alt="Contribution activity graph" width="95%"/>
-
-</div>
-
----
-
-<div align="center">
-
 
 </div>
