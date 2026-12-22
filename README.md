@@ -27,6 +27,7 @@ the interface of AI and mathematical modeling.</p>
 <a href="https://www.researchgate.net/profile/Francesco-Cordoni">
   <img src="https://img.shields.io/badge/ResearchGate-00CCBB?style=flat-square&logo=researchgate&logoColor=white" alt="ResearchGate"/>
 </a>
+<img src="https://komarev.com/ghpvc/?username=francescogcordoni&style=flat-square&color=461D7C" alt="Profile views"/>
 
 </div>
 
@@ -77,11 +78,6 @@ single- and multi-event distributions across micrometer scales.
 *Phys. Med. Biol.* **69** 045005 (2024) —
 [doi:10.1088/1361-6560/ad1d66](https://doi.org/10.1088/1361-6560/ad1d66)
 
-<!-- Strongly recommended: one figure here — a depth-RBE curve or a spheroid snapshot.
-     A single image does more than everything above it.
-![GSM2 simulation](https://raw.githubusercontent.com/francescogcordoni/GSM2_Julia/main/results/figure1.png)
--->
-
 ---
 
 ## 💻 Languages
@@ -97,6 +93,30 @@ I primarily code in **Julia** and **R**, with performance-critical components in
 
 ---
 
+## 📊 GitHub activity
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=francescogcordoni&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=github_dark" alt="GitHub stats" height="165"/>
+<img src="https://streak-stats.demolab.com/?user=francescogcordoni&hide_border=true&theme=github-dark-blue" alt="Contribution streak" height="165"/>
+
+<br><br>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=francescogcordoni&theme=github_dark" alt="Repos per language" height="180"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=francescogcordoni&theme=github_dark" alt="Most commit language" height="180"/>
+
+<br><br>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=francescogcordoni&theme=github_dark&utcOffset=-6" alt="Productive time" height="180"/>
+
+<br><br>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=francescogcordoni&theme=github-compact&hide_border=true&area=true" alt="Contribution activity graph" width="95%"/>
+
+</div>
+
+---
+
 <div align="center">
 
 I am open to collaborations, student and postdoc enquiries, and friendly exchanges of ideas.
@@ -104,12 +124,3 @@ I am open to collaborations, student and postdoc enquiries, and friendly exchang
 **[YOUR_EMAIL@lsu.edu](mailto:YOUR_EMAIL@lsu.edu)**
 
 </div>
-
-<!--
-  If you want one stats card back, this is the least distracting one.
-  Note: utcOffset for Baton Rouge is -6, not 10.
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=francescogcordoni&theme=github_dark" alt="Languages"/>
-</div>
--->
