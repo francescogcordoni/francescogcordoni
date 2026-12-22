@@ -1,52 +1,111 @@
+<div align="center">
 
-<div align="center">
-    <h2>🚀 About Me</h2>
-<!--     <p><img src="termina-gh.gif" alt="Terminal GH GIF" /></p> -->
-    <p>I am a mathematician working on computational modeling, specializing in stochastic models, biological systems, computational oncology, radiotherapy, and scientific machine learning at the interface of AI and mathematical modeling.</p>
-</div>
+# Francesco G. Cordoni
 
-<div align="center">
-<h2 align="center" class="section-heading">🌐 Connect with Me</h2>
-<p> Feel free to connect with me on LinkedIn. You can also explore my work on ArXiv or ResearchGate. I’m open to collaborations, opportunities, and friendly exchanges of ideas! </p>
-<div align="center">
-  <a href="https://www.linkedin.com/in/francesco-giuseppe-cordoni-009a1025a/">
-    <img src="https://img.shields.io/badge/FrancescoCordoni-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://www.researchgate.net/profile/Francesco-Cordoni?ev=hdr_xprf&_tp=eyJjb250ZXh0Ijp7ImZpcnN0UGFnZSI6ImhvbWUiLCJwYWdlIjoiaG9tZSIsInBvc2l0aW9uIjoiZ2xvYmFsSGVhZGVyIn19">
-    <img src="https://img.shields.io/badge/Research_Gate-00CCBB.svg?&style=for-the-badge&logo=ResearchGate&logoColor=white"/>
-  </a>
-   <a href="https://arxiv.org/search/?query=Cordoni%2C+F&searchtype=author&abstracts=show&order=-announced_date_first&size=50">
-    <img src="https://img.shields.io/badge/arXiv-<INDEX>-<COLOR>.svg"/>
-  </a>
-<a href="https://github.com/francescogcordoni/francescogcordoni" target="_blank">
-    <img src="https://img.shields.io/badge/View%20on%20GitHub-%230077B5.svg?&style=for-the-badge&logo=github&logoColor=white" alt="GitHub Skyline"/>
+**Assistant Professor of Computational Modeling**
+Department of Civil &amp; Environmental Engineering — Louisiana State University
+
+<p>I am a mathematician working on computational modeling, specializing in stochastic models,
+biological systems, computational oncology, radiotherapy, and scientific machine learning at
+the interface of AI and mathematical modeling.</p>
+
+<a href="https://www.lsu.edu/eng/cee/people/cordoni.php">
+  <img src="https://img.shields.io/badge/LSU-Faculty_page-461D7C?style=flat-square" alt="LSU"/>
 </a>
-<img src="https://komarev.com/ghpvc/?username=francescogcordoni&style=for-the-badge" alt="Profile views" />
+<a href="https://arxiv.org/a/cordoni_f_1">
+  <img src="https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white" alt="arXiv"/>
+</a>
+<a href="https://scholar.google.com/citations?user=YOUR_ID">
+  <img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar"/>
+</a>
+<a href="https://orcid.org/YOUR-ORCID">
+  <img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID"/>
+</a>
+<a href="https://www.linkedin.com/in/francesco-giuseppe-cordoni-009a1025a/">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://www.researchgate.net/profile/Francesco-Cordoni">
+  <img src="https://img.shields.io/badge/ResearchGate-00CCBB?style=flat-square&logo=researchgate&logoColor=white" alt="ResearchGate"/>
+</a>
+
 </div>
 
-<h2 align="center" class="section-heading">💻 Programming Languages</h2>
-<p> I primarily code in R and Julia, although occasionally I implement solutions in C++</p>
-<div align="center">
-  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R" />
-  <img src="https://img.shields.io/badge/Julia-9558B2?style=for-the-badge&logo=julia&logoColor=white" alt="Julia"/>
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++"/>
+---
+
+## 🔬 Research
+
+- **Stochastic modeling** — stochastic differential equations, port-Hamiltonian systems, multiscale dynamics
+- **Radiation biophysics** — mechanistic models of radiation-induced DNA damage, cell survival, particle therapy
+- **Scientific machine learning** — physics-informed AI, neural operators, generative surrogate models
+- **Predictive simulation** — uncertainty quantification, model discovery, digital twins
+
+I am a developer of the **Generalized Stochastic Microdosimetric Model (GSM²)**, a mechanistic
+framework linking stochastic microscopic energy deposition to cell survival.
+
+---
+
+## 🧬 Featured project
+
+### [GSM2_Julia](https://github.com/francescogcordoni/GSM2_Julia)
+
+A Julia framework for simulating the effect of a particle beam on a cell population, built as a
+full chain from physics to biology:
+
+| Stage | What it does |
+|-------|--------------|
+| **Dose deposition** | Monte Carlo energy deposition for mono- and polyenergetic ion beams, with optional energy loss along the path (GPU path available) |
+| **DNA damage** | Stochastic lesion induction and repair via GSM², with phase-specific parameters |
+| **Cell fate** | Survival probabilities, with immediate or delayed death of lethally damaged cells |
+| **Population dynamics** | Event-driven agent-based model: cell cycle, division, contact inhibition, migration, fractionated and continuous irradiation |
+
+`scripts/` and `results/` reproduce the figures of
+[arXiv:2604.27630](https://arxiv.org/abs/2604.27630); `example/` has starter scripts.
+
+<!-- Strongly recommended: add one figure here — a survival curve or a spheroid snapshot.
+     A single image does more than everything above it.
+![GSM2 simulation](https://raw.githubusercontent.com/francescogcordoni/GSM2_Julia/main/results/figure1.png)
+-->
+
+---
+
+## 📄 Selected publications
+
+| Year | Work | Venue |
+|------|------|-------|
+| 2026 | A stochastic agent-based extension of GSM² for particle therapy: cell-cycle dynamics, dose-rate dependence, and fractionation effects | [arXiv:2604.27630](https://arxiv.org/abs/2604.27630) |
+| 2025 | Integrating nano- and micrometer-scale energy deposition models for mechanistic prediction of radiation-induced DNA damage and cell survival | [arXiv:2507.00929](https://arxiv.org/abs/2507.00929) |
+| 2022 | Discrete stochastic port-Hamiltonian systems | *Automatica* 137, 110122 |
+
+Full list on [Google Scholar](https://scholar.google.com/citations?user=YOUR_ID).
+
+---
+
+## 💻 Languages
+
+I primarily code in **Julia** and **R**, with performance-critical components in **C++**.
 
 <div align="center">
-<h2 align="center" class="section-heading"> 💻 Github Stats</h2>
-<p>Welcome to my daily activity hub! Here, I showcase the repositories I actively contribute to. Each commit represents progress or fixes in ongoing projects, reflecting my commitment to continuous improvement and collaborative development. Dive into the commit messages for insights into my latest endeavors! Explore my GitHub stats to witness the delicate dance of code, coffee, and collaborations! Delve into the milestones of my digital journey!</p>
- <table align="center" width="100%" height="100%" >
-    <tr>
-       <td><img style="border: none;" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=francescogcordoni&theme=github_dark" alt="Francesco's GitHub Stats"/></td>   
-       <td><img style="border: none;" src="https://github-readme-streak-stats.herokuapp.com/?user=francescogcordoni&theme=merko" alt="Francesco's Contribution Streak"/></td>
-    </tr>
- </table>
-
- <table align="center" width="100%" height="100%" >
-    <tr>
-        <td><img style="border: none;" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=francescogcordoni&theme=github_dark" alt="Francesco's GitHub Stats"/></td>
-        <td><img style="border: none;" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=francescogcordoni&theme=github_dark&utcOffset=10" alt="Francesco's GitHub Stats"/>
-        <td><img style="border: none;" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=francescogcordoni&theme=github_dark" alt="Francesco's GitHub Stats"/></td>
-        <td><img style="border: none;" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=francescogcordoni&theme=github_dark" alt="Francesco's GitHub Stats"/></td>
-    </tr>
- </table>
+  <img src="https://img.shields.io/badge/Julia-9558B2?style=flat-square&logo=julia&logoColor=white" alt="Julia"/>
+  <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R"/>
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++"/>
+  <img src="https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white" alt="LaTeX"/>
 </div>
+
+---
+
+<div align="center">
+
+I am open to collaborations, student and postdoc enquiries, and friendly exchanges of ideas.
+
+**[YOUR_EMAIL@lsu.edu](mailto:YOUR_EMAIL@lsu.edu)**
+
+</div>
+
+<!--
+  If you want one stats card back, this is the least distracting one.
+  Note: utcOffset for Baton Rouge is -6, not 10.
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=francescogcordoni&theme=github_dark" alt="Languages"/>
+</div>
+-->
