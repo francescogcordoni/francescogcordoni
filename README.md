@@ -12,14 +12,14 @@ the interface of AI and mathematical modeling.</p>
 <a href="https://www.lsu.edu/eng/cee/people/cordoni.php">
   <img src="https://img.shields.io/badge/LSU-Faculty_page-461D7C?style=flat-square" alt="LSU"/>
 </a>
-<a href="https://arxiv.org/a/cordoni_f_1">
+<a href="https://arxiv.org/search/physics?searchtype=author&query=Cordoni,+F+G">
   <img src="https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white" alt="arXiv"/>
+</a>
+<a href="https://orcid.org/0000-0002-1295-7884">
+  <img src="https://img.shields.io/badge/ORCID-0000--0002--1295--7884-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID"/>
 </a>
 <a href="https://scholar.google.com/citations?user=YOUR_ID">
   <img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar"/>
-</a>
-<a href="https://orcid.org/YOUR-ORCID">
-  <img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID"/>
 </a>
 <a href="https://www.linkedin.com/in/francesco-giuseppe-cordoni-009a1025a/">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
@@ -44,39 +44,43 @@ framework linking stochastic microscopic energy deposition to cell survival.
 
 ---
 
-## 🧬 Featured project
+## 🧬 Featured projects
 
-### [GSM2_Julia](https://github.com/francescogcordoni/GSM2_Julia)
+### [GSM2_Julia](https://github.com/francescogcordoni/GSM2_Julia) &nbsp;·&nbsp; `Julia`
 
-A Julia framework for simulating the effect of a particle beam on a cell population, built as a
-full chain from physics to biology:
+A simulation framework for the effect of a particle beam on a cell population, built as a full
+chain from physics to biology:
 
 | Stage | What it does |
 |-------|--------------|
-| **Dose deposition** | Monte Carlo energy deposition for mono- and polyenergetic ion beams, with optional energy loss along the path (GPU path available) |
+| **Dose deposition** | Monte Carlo energy deposition for mono- and polyenergetic ion beams, with optional energy loss along the path and a GPU path |
 | **DNA damage** | Stochastic lesion induction and repair via GSM², with phase-specific parameters |
 | **Cell fate** | Survival probabilities, with immediate or delayed death of lethally damaged cells |
 | **Population dynamics** | Event-driven agent-based model: cell cycle, division, contact inhibition, migration, fractionated and continuous irradiation |
 
 `scripts/` and `results/` reproduce the figures of
-[arXiv:2604.27630](https://arxiv.org/abs/2604.27630); `example/` has starter scripts.
+[arXiv:2604.27630](https://arxiv.org/abs/2604.27630).
 
-<!-- Strongly recommended: add one figure here — a survival curve or a spheroid snapshot.
+<br>
+
+### [MONAS](https://github.com/BioRadModeling/MONAS) &nbsp;·&nbsp; `C++` &nbsp;·&nbsp; *BioRadModeling*
+
+**MicrOdosimetry-based modelliNg for RBE ASsessment** — a TOPAS Monte Carlo extension that turns
+simulated microdosimetric distributions into radiobiological predictions: dose-dependent RBE and
+cell survival curves, using four clinically relevant radiobiological models and validated against
+experimental spectra and *in vitro* survival data.
+
+Ships as both a standalone C++ program and a TOPAS extension, adding specific-energy scorers for
+single- and multi-event distributions across micrometer scales.
+
+📄 Cartechini, Missiaggia, Scifoni, La Tessa &amp; Cordoni,
+*Phys. Med. Biol.* **69** 045005 (2024) —
+[doi:10.1088/1361-6560/ad1d66](https://doi.org/10.1088/1361-6560/ad1d66)
+
+<!-- Strongly recommended: one figure here — a depth-RBE curve or a spheroid snapshot.
      A single image does more than everything above it.
 ![GSM2 simulation](https://raw.githubusercontent.com/francescogcordoni/GSM2_Julia/main/results/figure1.png)
 -->
-
----
-
-## 📄 Selected publications
-
-| Year | Work | Venue |
-|------|------|-------|
-| 2026 | A stochastic agent-based extension of GSM² for particle therapy: cell-cycle dynamics, dose-rate dependence, and fractionation effects | [arXiv:2604.27630](https://arxiv.org/abs/2604.27630) |
-| 2025 | Integrating nano- and micrometer-scale energy deposition models for mechanistic prediction of radiation-induced DNA damage and cell survival | [arXiv:2507.00929](https://arxiv.org/abs/2507.00929) |
-| 2022 | Discrete stochastic port-Hamiltonian systems | *Automatica* 137, 110122 |
-
-Full list on [Google Scholar](https://scholar.google.com/citations?user=YOUR_ID).
 
 ---
 
