@@ -119,8 +119,5 @@ I primarily code in **Julia** and **R**, with performance-critical components in
 
 <div align="center">
 
-I am open to collaborations, student and postdoc enquiries, and friendly exchanges of ideas.
-
-**[YOUR_EMAIL@lsu.edu](mailto:YOUR_EMAIL@lsu.edu)**
 
 </div>
